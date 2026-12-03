@@ -17,3 +17,6 @@ html{scroll-padding-top:100px}header{position:sticky;top:0;z-index:10;box-shadow
 
 /* v0.5.1 — propósito e voluntariado */
 .purpose{background:var(--forest);color:var(--paper)}.purpose-grid{display:grid;grid-template-columns:1.5fr 1fr;align-items:center;gap:clamp(24px,5vw,64px)}.purpose h2,.purpose .eyebrow{color:var(--paper)}.purpose p{max-width:65ch}.purpose-quote{border-left:2px solid var(--wood);padding:18px 24px;background:#ffffff09;border-radius:0 8px 8px 0}.purpose-quote blockquote{margin:18px 0;font-family:Georgia,serif;font-size:clamp(1.35rem,2.6vw,2rem);line-height:1.45}.purpose-quote cite{font-size:.85rem;font-style:normal;color:#e1d7c8}@media(max-width:760px){.purpose-grid{grid-template-columns:1fr}.purpose-quote{padding:16px 20px}}
+
+/* v0.6.0 — navegação final */
+@media(max-width:760px){header nav div{display:flex;flex-wrap:wrap;column-gap:12px;row-gap:0}header nav div a{padding:8px 0}html{scroll-padding-top:140px}}@media(max-width:350px){header nav div{column-gap:9px}}.purpose-quote .eyebrow{letter-spacing:.08em}
