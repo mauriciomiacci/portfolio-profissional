@@ -20,5 +20,3 @@ html{scroll-padding-top:100px}header{position:sticky;top:0;z-index:10;box-shadow
 
 /* v0.6.0 — navegação final */
 @media(max-width:760px){header nav div{display:flex;flex-wrap:wrap;column-gap:12px;row-gap:0}header nav div a{padding:8px 0}html{scroll-padding-top:140px}}@media(max-width:350px){header nav div{column-gap:9px}}.purpose-quote .eyebrow{letter-spacing:.08em}
-/* HML — ajuste visual 05: largura editorial moderada, capa original */
-@media screen and (min-width:761px){.wrap{width:min(1080px,88%)}.hero-grid{gap:clamp(28px,4vw,48px)}.hero .scene{width:100%;height:auto;aspect-ratio:auto;object-fit:contain;max-width:460px;justify-self:center}.resume,.project-detail{max-width:900px}}
