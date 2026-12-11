@@ -20,3 +20,5 @@ html{scroll-padding-top:100px}header{position:sticky;top:0;z-index:10;box-shadow
 
 /* v0.6.0 — navegação final */
 @media(max-width:760px){header nav div{display:flex;flex-wrap:wrap;column-gap:12px;row-gap:0}header nav div a{padding:8px 0}html{scroll-padding-top:140px}}@media(max-width:350px){header nav div{column-gap:9px}}.purpose-quote .eyebrow{letter-spacing:.08em}
+/* HML — somente tamanho da fotografia */
+@media screen{.hero .scene{width:80%;height:auto;max-height:none;aspect-ratio:4/3;justify-self:center}}
