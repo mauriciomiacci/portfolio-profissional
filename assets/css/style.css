@@ -20,3 +20,35 @@ html{scroll-padding-top:100px}header{position:sticky;top:0;z-index:10;box-shadow
 
 /* v0.6.0 — navegação final */
 @media(max-width:760px){header nav div{display:flex;flex-wrap:wrap;column-gap:12px;row-gap:0}header nav div a{padding:8px 0}html{scroll-padding-top:140px}}@media(max-width:350px){header nav div{column-gap:9px}}.purpose-quote .eyebrow{letter-spacing:.08em}
+
+/* RELEASE-001 — densidade editorial, candidata HML */
+@media screen {
+body{line-height:1.5}
+.wrap{width:min(1280px,92%)}
+nav{padding:12px 0;gap:12px}nav div{gap:14px}
+.hero{padding:clamp(28px,4vw,48px) 0}
+.hero-grid{gap:clamp(20px,3vw,40px)}
+.hero h1{margin:10px 0 12px;font-size:clamp(2.2rem,4vw,3.5rem)}
+.hero p{line-height:1.55;margin:8px 0 12px}
+.hero .scene{max-height:360px;object-fit:cover}
+.hero-links{margin-top:12px!important}
+section{padding:32px 0}
+h2{margin:8px 0 12px}p{margin:8px 0 12px}
+.grid{gap:12px;align-items:start;grid-template-columns:repeat(3,minmax(0,1fr))}
+.tile{padding:16px;min-width:0;overflow-wrap:anywhere}
+.tile h3{margin:5px 0 6px}.tile p{margin:4px 0 8px}.tile p:last-child{margin-bottom:0}
+.profile-strip{padding:12px 0;margin:16px 0;gap:12px}
+.subsection{margin-top:20px}.subsection>h3,.learning h3{margin:8px 0 10px}
+.tech-list,.company-list{gap:5px;margin:8px 0}.tech-list span{padding:3px 7px}
+.skill .tech-list{padding-top:4px;margin-top:6px}
+.section-intro{margin-bottom:14px}.learning{padding:14px 16px;margin-top:16px}
+#formacao>h3:not(:first-child){margin-top:18px}
+.projects .grid+h3,.projects .subsection+h3{margin-top:22px}
+.contact-grid{gap:12px;margin-top:14px}.contact-grid .button{margin-top:8px}
+.purpose-grid{gap:clamp(18px,3vw,36px)}.purpose-quote{padding:14px 18px}.purpose-quote blockquote{margin:8px 0 12px}
+footer{padding:16px 0}
+@media(min-width:1100px){#trajetoria .grid{grid-template-columns:repeat(4,minmax(0,1fr))}.education{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:950px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.wrap{width:92%}.hero{padding:22px 0}.hero-grid{gap:16px}.hero .scene{max-height:260px}.hero h1{font-size:clamp(2rem,8vw,2.8rem)}section{padding:24px 0}.profile-strip{gap:10px}.subsection{margin-top:18px}.tile{padding:14px}header nav div a{padding:6px 0}html{scroll-padding-top:150px}}
+@media(max-width:520px){.grid{grid-template-columns:1fr}.hero .scene{max-height:230px}.contact-grid .button{align-self:stretch}.tile{padding:14px}}
+}
