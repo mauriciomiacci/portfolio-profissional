@@ -492,3 +492,64 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--wood);outline-offse
  .subsection{margin-top:44px}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;scroll-behavior:auto!important}.tile:hover{transform:none}}
+
+
+/* v1.1.0 — cartões elevados com acabamento tecnológico sutil */
+:root{
+ --card-glow:rgba(32,59,49,.16);
+ --card-edge:rgba(32,59,49,.34);
+}
+.tile{
+ isolation:isolate;
+ transform:translateY(0);
+ border:1px solid #d7e0d8;
+ border-radius:9px;
+ background:linear-gradient(145deg,rgba(255,255,255,.98),rgba(250,250,246,.96));
+ box-shadow:0 3px 8px rgba(23,43,64,.045),0 12px 26px rgba(23,43,64,.055);
+ transition:transform .28s cubic-bezier(.2,.7,.2,1),box-shadow .28s ease,border-color .28s ease,background .28s ease;
+}
+.tile:after{
+ content:"";
+ display:block;
+ position:absolute;
+ z-index:-1;
+ inset:0;
+ border-radius:inherit;
+ pointer-events:none;
+ opacity:0;
+ background:radial-gradient(420px circle at var(--pointer-x,50%) var(--pointer-y,0%),rgba(179,152,118,.13),transparent 58%);
+ transition:opacity .28s ease;
+}
+.tile:hover,.tile:focus-within{
+ transform:translateY(-7px);
+ border-color:var(--card-edge);
+ box-shadow:0 7px 14px rgba(23,43,64,.07),0 22px 42px var(--card-glow),0 0 0 1px rgba(179,152,118,.12);
+}
+.tile:hover:after,.tile:focus-within:after{opacity:1}
+#competencias .tile{
+ box-shadow:0 4px 12px rgba(23,43,64,.045),0 12px 24px rgba(23,43,64,.045);
+}
+#competencias .tile:hover,#competencias .tile:focus-within{
+ box-shadow:0 8px 16px rgba(23,43,64,.07),0 24px 42px rgba(32,59,49,.14),0 0 0 1px rgba(179,152,118,.16);
+}
+.projects .tile:hover,.projects .tile:focus-within{
+ box-shadow:0 8px 16px rgba(23,43,64,.07),0 24px 44px rgba(32,59,49,.16),0 0 0 1px rgba(179,152,118,.18);
+}
+#trajetoria .tile:before{transition:width .25s ease,opacity .25s ease}
+#trajetoria .tile:hover:before,#trajetoria .tile:focus-within:before{width:6px}
+.tag,.tech-list span{transition:background .22s ease,border-color .22s ease,color .22s ease}
+.tile:hover .tag,.tile:focus-within .tag{background:#e9efe8;border-color:#c8d6ca}
+.contact-grid .tile .button{transition:transform .22s ease,box-shadow .22s ease}
+.contact-grid .tile:hover .button,.contact-grid .tile:focus-within .button{transform:translateY(-2px);box-shadow:0 7px 16px rgba(32,59,49,.2)}
+@media(hover:none){
+ .tile:hover{transform:none}
+ .tile:active{transform:scale(.99)}
+}
+@media(max-width:760px){
+ .tile{border-radius:7px}
+ .tile:hover,.tile:focus-within{transform:translateY(-3px);box-shadow:0 5px 12px rgba(23,43,64,.06),0 14px 26px rgba(32,59,49,.10)}
+}
+@media(prefers-reduced-motion:reduce){
+ .tile,.tile:after,.tag,.tech-list span,.contact-grid .tile .button{transition:none!important}
+ .tile:hover,.tile:focus-within{transform:none}
+}
