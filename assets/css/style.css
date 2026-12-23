@@ -257,3 +257,119 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--wood);outline-offse
   html{scroll-behavior:auto}
   .tile:hover{transform:none}
 }
+
+
+/* v0.9.0 — redesign estrutural: editorial tech, inspirado na composição do Alignerr */
+:root{--forest:#183d32;--forest-deep:#102b24;--blue:#172b40;--wood:#b89a70;--paper:#f5f4ef;--ink:#18251f;--muted:#65736b;--line:#dce3dc;--surface:#fff}
+body{background:#f5f4ef;color:#18251f;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:-.018em}
+.wrap{width:min(1280px,calc(100% - 64px))}
+header{position:sticky;top:0;z-index:30;background:rgba(16,43,36,.94);backdrop-filter:blur(18px);border-bottom:1px solid #ffffff20}
+header nav{min-height:82px;padding:14px 0}
+.brand{font-size:.78rem;letter-spacing:.16em;color:#fff}
+nav div{gap:clamp(10px,1.4vw,21px)}
+nav div a{font-size:.82rem;color:#e2eae4;opacity:.88}
+nav div a:hover{opacity:1;color:#fff}
+.hero{isolation:isolate;overflow:hidden;min-height:660px;padding:clamp(72px,9vw,130px) 0 86px;background:#f4f2eb}
+.hero:before{content:"";position:absolute;z-index:-1;width:740px;height:740px;border-radius:50%;right:-190px;top:-390px;border:1px solid #183d3218;box-shadow:0 0 0 70px #183d3207,0 0 0 140px #183d3205}
+.hero:after{content:"";position:absolute;z-index:-1;left:0;bottom:0;width:100%;height:9px;background:linear-gradient(90deg,#183d32 0 38%,#b89a70 38% 55%,#d9e1d9 55% 100%)}
+.hero-grid{grid-template-columns:minmax(0,1.08fr) minmax(380px,.92fr);gap:clamp(42px,7vw,100px)}
+.hero .eyebrow{font-size:.72rem;letter-spacing:.19em;display:inline-flex;align-items:center;gap:12px}
+.hero .eyebrow:before{content:"";width:34px;height:2px;background:#b89a70}
+h1{font-size:clamp(3.6rem,7vw,6.7rem);line-height:.94;letter-spacing:-.078em;font-weight:780;max-width:10ch;margin:27px 0 30px;color:#183d32}
+h2{font-size:clamp(2.35rem,4.2vw,4rem);line-height:1.02;letter-spacing:-.065em;font-weight:760;color:#183d32}
+h3{color:#183d32;letter-spacing:-.035em}
+.hero p{max-width:58ch;color:#4b5c52;font-size:1.08rem;line-height:1.85}
+.hero .button{padding:15px 23px;border-radius:4px;font-size:.9rem;font-weight:700;box-shadow:0 10px 24px #183d3224}
+.hero .button.alt{background:transparent;border:1px solid #183d32;color:#183d32;box-shadow:none}
+.hero-links{font-size:.88rem!important;color:#68766d;margin-top:28px!important}
+.scene{aspect-ratio:4/5;max-height:590px;border-radius:3px;object-fit:cover;border:0;box-shadow:22px 22px 0 #dce4dc,0 30px 80px #183d3230;position:relative}
+section{padding:clamp(76px,9vw,122px) 0}
+section .eyebrow{font-size:.68rem;letter-spacing:.2em;color:#8a7658}
+#sobre{background:#fff}
+#sobre>.wrap>h2,#competencias h2,#contato h2{max-width:16ch;margin:15px 0 28px}
+#sobre>.wrap>p{max-width:82ch;font-size:1.06rem;line-height:1.9;color:#526057}
+.profile-strip{margin:50px 0 66px;padding:28px 0;grid-template-columns:repeat(3,1fr);border-block:1px solid #dfe5df}
+.profile-strip>div{padding-left:20px;border-left:2px solid #b89a70}
+.profile-strip strong{font-size:1rem;line-height:1.45}
+.subsection{margin-top:65px}
+.subsection>h3{font-size:1.8rem;margin-bottom:10px}
+.subsection>.grid{margin-top:26px}
+.grid{gap:18px}
+.tile{border:1px solid #e1e7e1;border-radius:5px;background:#fff;padding:28px;box-shadow:0 5px 20px #142d2010;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+.tile:after{display:none}
+.tile:hover{transform:translateY(-6px);border-color:#b6c8b9;box-shadow:0 20px 42px #142d2018}
+.tile h3{font-size:1.12rem;margin:9px 0 12px}
+.tile p{color:#5c6a61;line-height:1.72}
+.tag{display:inline-flex;align-self:flex-start;border:1px solid #dce6dd;background:#f1f5f0;color:#315b47;border-radius:2px;padding:5px 9px;font-size:.65rem;letter-spacing:.13em}
+#trajetoria .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+#trajetoria .tile{position:relative;padding:30px 30px 30px 35px;min-height:190px}
+#trajetoria .tile:before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:#b89a70}
+#trajetoria .tile h3{font-size:1.35rem}
+#formacao .education{grid-template-columns:repeat(3,minmax(0,1fr))}
+#competencias{background:#f0f3ef}
+#competencias .wrap>h2{max-width:14ch}
+.section-intro{max-width:72ch;color:#5c6a61;font-size:1.05rem;line-height:1.8;margin-bottom:38px}
+#competencias .grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+#competencias .tile{min-height:275px;padding:28px 26px;box-shadow:none;border-color:#dce4dc;background:#fff}
+#competencias .tile:before{content:"";display:block;width:42px;height:4px;background:#b89a70;margin:0 0 22px}
+#competencias .tile h3{font-size:1.18rem}
+.tech-list{gap:7px}
+.tech-list span{background:#f1f5f0;border:1px solid #e0e8e0;color:#315b47;border-radius:2px;font-size:.72rem;padding:6px 9px}
+.learning{margin-top:24px;background:#183d32;color:#edf2ed;border:0;border-left:4px solid #b89a70;border-radius:0;padding:28px 30px}
+.learning h3{color:#fff;font-size:1.35rem}
+.learning p{color:#d5e0d7;line-height:1.8}
+.projects{background:#e6ebe5;position:relative;overflow:hidden}
+.projects:before{content:"";position:absolute;right:-170px;top:-250px;width:600px;height:600px;border:1px solid #183d3218;border-radius:50%;box-shadow:0 0 0 55px #183d3205,0 0 0 110px #183d3205}
+.projects .wrap{position:relative}
+.projects .wrap>h2{max-width:13ch}
+.projects .wrap>h3{margin-top:45px;font-size:1.55rem}
+.projects .grid{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:25px}
+.projects .tile{background:#fff;border-color:#d6e0d7;min-height:220px}
+.projects .tile h3{font-size:1.22rem}
+.projects .subsection{margin-top:48px}
+.projects .subsection>.tile{max-width:100%;min-height:0}
+.projects a{color:#183d32;font-weight:700;text-underline-offset:4px}
+.purpose{background:#102b24;position:relative;overflow:hidden}
+.purpose:before{content:"";position:absolute;right:-200px;top:-260px;width:650px;height:650px;border:1px solid #ffffff20;border-radius:50%;box-shadow:0 0 0 65px #ffffff08,0 0 0 130px #ffffff05}
+.purpose-grid{position:relative;grid-template-columns:1.3fr .7fr;gap:clamp(40px,8vw,120px)}
+.purpose h2{font-size:clamp(2.6rem,5vw,4.8rem);max-width:12ch;color:#f5f4ef}
+.purpose .eyebrow{color:#d5bd97}
+.purpose p{color:#dce6df;line-height:1.9;font-size:1.03rem}
+.purpose-quote{border:1px solid #ffffff25;border-left:4px solid #b89a70;background:#ffffff09;border-radius:0;padding:32px}
+.purpose-quote blockquote{font-size:clamp(1.6rem,2.5vw,2.3rem);line-height:1.35;color:#fff}
+.purpose-quote cite{color:#d5bd97}
+#contato{background:#fff}
+#contato .wrap>p{max-width:72ch;color:#5c6a61;line-height:1.8}
+.contact-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:36px}
+.contact-grid .tile{min-height:235px;padding:30px}
+.contact-grid .tile h3{font-size:1.35rem}
+.contact-grid .button{background:#183d32;border-radius:3px;padding:12px 18px}
+footer{background:#0b201a;padding:32px 0;color:#cbd8cf;letter-spacing:.04em;font-size:.82rem}
+.skip-link{background:#fff;color:#183d32}
+@media(max-width:950px){
+ .wrap{width:min(100% - 44px,1280px)}
+ .hero-grid{grid-template-columns:1fr  .82fr;gap:34px}
+ h1{font-size:clamp(3.3rem,7vw,5rem)}
+ #competencias .grid,.projects .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #formacao .education{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:760px){
+ .wrap{width:calc(100% - 36px)}
+ header nav{padding:12px 0;gap:9px}
+ header nav div{width:100%;display:flex;flex-wrap:wrap;gap:5px 14px}
+ header nav div a{font-size:.75rem;padding:5px 0}
+ .hero{min-height:0;padding:56px 0 64px}
+ .hero-grid{grid-template-columns:1fr;gap:36px}
+ h1{font-size:clamp(3.25rem,12vw,5.2rem);max-width:10ch}
+ .hero p{font-size:1rem}
+ .scene{aspect-ratio:16/10;max-height:400px;box-shadow:12px 12px 0 #dce4dc,0 20px 50px #183d3225}
+ section{padding:64px 0}
+ .profile-strip{grid-template-columns:1fr;gap:18px;margin:34px 0 48px}
+ #trajetoria .grid,#formacao .education,#competencias .grid,.projects .grid,.contact-grid{grid-template-columns:1fr}
+ #competencias .tile{min-height:0}
+ .purpose-grid{grid-template-columns:1fr;gap:30px}
+ .purpose h2{font-size:clamp(2.8rem,10vw,4.2rem)}
+ .purpose-quote{padding:23px}
+ .subsection{margin-top:48px}
+}
+@media(prefers-reduced-motion:reduce){.tile:hover{transform:none}}
